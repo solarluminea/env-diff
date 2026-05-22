@@ -1,0 +1,14 @@
+{
+  "name": "@solarluminea/env-diff",
+  "version": "1.0.0",
+  "description": "CLI to diff .env files — find missing or empty variables between environments",
+  "main": "index.js",
+  "bin": { "env-diff": "./index.js" },
+  "scripts": { "test": "node test.js" },
+  "keywords": ["env", "dotenv", "diff", "environment", "cli", "devops", "zero-dependency"],
+  "author": "Nicolas Pavlovič <solar@luminea.sk>",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/solarluminea/env-diff.git" },
+  "homepage": "https://github.com/solarluminea/env-diff#readme",
+  "engines": { "node": ">=14" }
+}
